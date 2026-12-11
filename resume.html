@@ -69,6 +69,18 @@
         .job-date {
             font-style: italic;
             color: #777;
+            white-space: nowrap;
+        }
+        .entry-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            flex-wrap: wrap;
+            gap: 0 16px;
+            margin: 1em 0;
+        }
+        .entry-row p {
+            margin: 0;
         }
         ul {
             padding-left: 20px;
@@ -86,65 +98,91 @@
     </nav>
     <div class="contact-info">
         <h1>Ahmad Chalhoub</h1>
-        <p>Novi, MI | <a href="mailto:aachalho@umich.edu">aachalho@umich.edu</a></p>
+        <p>Novi, MI | <a href="mailto:aachalho@umich.edu">aachalho@umich.edu</a> | <a href="https://www.linkedin.com/in/ahmad-chalhoub-4ba303149/" target="_blank" rel="noopener noreferrer">LinkedIn</a> | <a href="https://github.com/ahmadchalhoub" target="_blank" rel="noopener noreferrer">GitHub</a> | <a href="https://scholar.google.com/citations?user=gLHxg7IAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a></p>
     </div>
 
     <h2 class="section-title">Summary</h2>
-    <p>Senior Systems Architect at Qualcomm working on Automated Driving. Previously led 3D sensor fusion and real-time deep learning perception for Mitsubishi Electric's HubPilot project. Pursuing an MEng in CSE at the University of Michigan, Ann Arbor.</p>
+    <p>Senior Systems Architect at Qualcomm, contributing to the system design and architecture of its automated driving stack. Previously led 3D sensor fusion and real-time deep learning perception for Mitsubishi Electric's HubPilot autonomous trucks, from research through deployment. Co-author of an AAAI 2027 paper on end-to-end driving.</p>
 
     <h2 class="section-title">Experience</h2>
     <p class="company-title">Qualcomm</p>
 
     <div class="job-entry">
-        <p class="job-title">Senior Systems Architect - Automated Driving</p>
-        <p class="job-date">Aug 2026 - Present</p>
+        <div class="entry-row">
+            <p class="job-title">Senior Systems Architect, Automated Driving</p>
+            <p class="job-date">Aug 2026 – Present</p>
+        </div>
         <ul>
-            <li>Working on Automated Driving.</li>
+            <li>Contribute to the system design and architecture modeling of Qualcomm's automated driving (AD) stack.</li>
         </ul>
     </div>
 
-    <p class="company-title">Mitsubishi Electric Automotive America (MEAA)</p>
+    <p class="company-title">Mitsubishi Electric Automotive America</p>
 
     <div class="job-entry">
-        <p class="job-title">Automotive Perception Engineer III</p>
-        <p class="job-date">Sep 2024 - Aug 2026</p>
+        <div class="entry-row">
+            <p class="job-title">Automotive Perception Engineer III</p>
+            <p class="job-date">Sep 2024 – Aug 2026</p>
+        </div>
         <ul>
-            <li>Led end-to-end development, integration, and testing of HubPilot's perception system (HubDrive), exceeding accuracy requirements.</li>
-            <li>Researched, prototyped, and developed advanced 3D perception models, emphasizing sensor fusion approaches.</li>
-            <li>Solely designed, developed, deployed, and tested HubPilot's YardPass feature.</li>
-            <li>Optimized deep learning models and perception software for NVIDIA embedded SoCs.</li>
-            <li>Collaborated with cross-functional teams in Japan and research scientists at MERL on development efforts.</li>
-        </ul>
-    </div>
-
-    <div class="job-entry">
-        <p class="job-title">Automotive Perception Engineer II</p>
-        <p class="job-date">Jan 2022 - Sep 2024</p>
-        <ul>
-            <li>Spearheaded the design and development of HubPilot's HubDrive system from concept to initial deployment, ensuring robust architecture and on-schedule delivery.</li>
-            <li>Orchestrated data collection and labeling for multiple RGB camera deep learning models.</li>
-            <li>Translated overall system and customer requirements into multi-level perception specifications.</li>
+            <li>Led end-to-end development, integration, and testing of HubDrive, the perception system for HubPilot's geofenced autonomous trucks, exceeding accuracy requirements.</li>
+            <li>Researched, prototyped, and developed 3D perception models centered on multimodal sensor fusion.</li>
+            <li>Single-handedly designed, developed, deployed, and tested HubPilot's YardPass feature.</li>
+            <li>Optimized deep learning models and perception software for real-time inference on NVIDIA embedded SoCs.</li>
+            <li>Collaborated with engineering teams in Japan and research scientists at MERL.</li>
         </ul>
     </div>
 
     <div class="job-entry">
-        <p class="job-title">Machine Learning Research Intern</p>
-        <p class="job-date">May 2021 - Dec 2021</p>
+        <div class="entry-row">
+            <p class="job-title">Automotive Perception Engineer II</p>
+            <p class="job-date">Jan 2022 – Sep 2024</p>
+        </div>
         <ul>
-            <li>Led MEAA's first in-house High-Performance Compute (HPC) machine build for on-site data processing.</li>
-            <li>Developed a deep learning vision solution for Qualcomm's SoC (showcased at CES) using the Neural Processing SDK.</li>
+            <li>Spearheaded HubDrive from concept to first deployment, owning its architecture and on-schedule delivery.</li>
+            <li>Built multiple RGB camera models end to end: data collection, labeling, training, evaluation, ROS integration.</li>
+            <li>Translated system and customer requirements into multi-level perception specifications.</li>
         </ul>
     </div>
 
-    <h2 class="section-title">Research Experience</h2>
-    <p><strong>University of Michigan, Ann Arbor</strong> | Jan 2025 - May 2026</p>
-    <p>Using VLMs for end-to-end autonomous driving; RobustNet group (advised by Prof. Morley Mao)</p>
+    <div class="job-entry">
+        <div class="entry-row">
+            <p class="job-title">Machine Learning Research Intern</p>
+            <p class="job-date">May 2021 – Dec 2021</p>
+        </div>
+        <ul>
+            <li>Led the company's first in-house high-performance compute (HPC) build for on-site data processing.</li>
+            <li>Developed a deep learning vision solution on a Qualcomm SoC (Neural Processing SDK), showcased at CES.</li>
+        </ul>
+    </div>
+
+    <h2 class="section-title">Research &amp; Publications</h2>
+    <div class="job-entry">
+        <p class="company-title">University of Michigan</p>
+        <div class="entry-row">
+            <p class="job-title">RobustNet Group, advised by Prof. Z. Morley Mao</p>
+            <p class="job-date">Jan 2025 – May 2026</p>
+        </div>
+        <ul>
+            <li>Researched vision-language models (VLMs) for end-to-end autonomous driving.</li>
+        </ul>
+        <p>R. Zhu, Y. He, B. Zheng, Z. Zhao, <strong>A. Chalhoub</strong>, Q. Zhang, Z. M. Mao. <a href="https://arxiv.org/abs/2605.17284" target="_blank" rel="noopener noreferrer"><em>CLAP: Contrastive Latent-space Prompt Optimization for End-to-end Autonomous Driving.</em></a> <strong>AAAI 2027.</strong></p>
+    </div>
 
     <h2 class="section-title">Education</h2>
-    <p><strong>MEng - Computer Science &amp; Engineering</strong> - University of Michigan, Ann Arbor | Dec 2027</p>
-    <p><strong>BEng - Robotics and Mechatronic Systems</strong> - University of Detroit Mercy | Dec 2021</p>
+    <div class="entry-row">
+        <p><strong>University of Michigan, Ann Arbor</strong> · M.Eng., Computer Science &amp; Engineering</p>
+        <p class="job-date">Expected Dec 2028</p>
+    </div>
+    <div class="entry-row">
+        <p><strong>University of Detroit Mercy</strong> · B.Eng., Robotics and Mechatronic Systems</p>
+        <p class="job-date">Dec 2021</p>
+    </div>
 
     <h2 class="section-title">Skills</h2>
-    <p>3D Computer Vision, Multimodal Sensor Fusion, Python &amp; C++, PyTorch, ROS2, Git, Linux, Deep Learning, Leadership</p>
+    <p><strong>Perception &amp; ML:</strong> 3D computer vision, multimodal sensor fusion, deep learning, VLMs, model optimization</p>
+    <p><strong>Software:</strong> Python, C++, PyTorch, ROS 2, Linux, Git</p>
+    <p><strong>Platforms:</strong> NVIDIA embedded SoCs, Qualcomm Neural Processing SDK, HPC workstations</p>
+    <p><strong>Systems:</strong> System architecture, SysML v2, requirements &amp; specifications, technical leadership</p>
 </body>
 </html>
